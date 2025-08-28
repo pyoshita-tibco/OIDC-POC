@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "OAuthPOC.Controllers.SampleController",
+    "Method": "GetData",
+    "RelativePath": "api/Sample/data",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
